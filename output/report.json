@@ -1,0 +1,505 @@
+{
+  "summary": {
+    "products_requested": 7,
+    "products_found": 6,
+    "products_not_found": 1,
+    "average_identity_completeness": 0.833,
+    "economic_fields_verified": 0
+  },
+  "products": [
+    {
+      "barcode": "7891000100103",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "7891000100103",
+        "name": "Leite Condensado Integral moça lata",
+        "brands": "Nestlé, Moça",
+        "categories": "Condensed milks",
+        "quantity": "395 g",
+        "packaging": "Metais,Lata",
+        "labels": "No gluten, No colorings, Contains lactose, Contains milk, No flavors",
+        "manufacturing_places": "São Paulo",
+        "origins": "Brazil",
+        "countries": "Brazil"
+      },
+      "identity_documented_fields": 10,
+      "identity_total_fields": 10,
+      "identity_completeness": 1.0,
+      "missing_identity_fields": [],
+      "open_food_facts_completeness": 1,
+      "last_modified": 1797441827,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/7891000100103.json",
+        "fetched_at": "2026-12-22T01:29:26Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "7894900010015",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "7894900010015",
+        "name": "Coca-Cola Original",
+        "brands": "Coca-Cola",
+        "categories": "Caffeinated colas, Sweetened beverages, pt:Bebidas não alcólicas, pt:Refrigerantes",
+        "quantity": "350 ml",
+        "packaging": "Metais,Metais recicláveis,Alumínio,Lata",
+        "labels": "No gluten, Do not freeze",
+        "manufacturing_places": null,
+        "origins": "Brazil",
+        "countries": "Brazil"
+      },
+      "identity_documented_fields": 9,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.9,
+      "missing_identity_fields": [
+        "Local de fabricação"
+      ],
+      "open_food_facts_completeness": 0.9,
+      "last_modified": 1796073579,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/7894900010015.json",
+        "fetched_at": "2026-12-22T01:29:28Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "7891910000197",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "7891910000197",
+        "name": "União Refinado",
+        "brands": "Tio João, União",
+        "categories": null,
+        "quantity": "1 kg",
+        "packaging": "Pacote",
+        "labels": "No gluten",
+        "manufacturing_places": null,
+        "origins": "Brazil, pt:SP, pt:Tarumã - SP",
+        "countries": "Brazil"
+      },
+      "identity_documented_fields": 8,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.8,
+      "missing_identity_fields": [
+        "Categoria",
+        "Local de fabricação"
+      ],
+      "open_food_facts_completeness": 0.8875,
+      "last_modified": 1783341064,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/7891910000197.json",
+        "fetched_at": "2026-12-22T01:29:30Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "7891000053508",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "7891000053508",
+        "name": "2.0",
+        "brands": "Nestlé, Nescau",
+        "categories": "Beverages, Instant chocolate powders, pt:Achocolatado em pó",
+        "quantity": "400 g",
+        "packaging": "Lata",
+        "labels": null,
+        "manufacturing_places": null,
+        "origins": null,
+        "countries": "Brazil"
+      },
+      "identity_documented_fields": 7,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.7,
+      "missing_identity_fields": [
+        "Selos e rótulos",
+        "Local de fabricação",
+        "Origem declarada"
+      ],
+      "open_food_facts_completeness": 0.65,
+      "last_modified": 1775134416,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/7891000053508.json",
+        "fetched_at": "2026-12-22T01:29:34Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "5601045300022",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "5601045300022",
+        "name": "Guaraná",
+        "brands": "Guaraná Antarctica, SUMOL + COMPAL MARCAS S.A.",
+        "categories": "Sodas, Sweetened beverages",
+        "quantity": "33 cl",
+        "packaging": "Métal, en:Recyclable Metals, Aluminium, Boîte de conserve ou canette, Canette",
+        "labels": "Green Dot",
+        "manufacturing_places": null,
+        "origins": "Brazil",
+        "countries": "Brazil, France, Italy, Portugal, Spain, Switzerland"
+      },
+      "identity_documented_fields": 9,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.9,
+      "missing_identity_fields": [
+        "Local de fabricação"
+      ],
+      "open_food_facts_completeness": 0.9875,
+      "last_modified": 1793196023,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/5601045300022.json",
+        "fetched_at": "2026-12-22T01:29:38Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "3155250349793",
+      "found_in_catalogue": true,
+      "identity": {
+        "barcode": "3155250349793",
+        "name": "Creme Chantilly Président",
+        "brands": "Président",
+        "categories": "Whipped cream under pressure UHT, Whipped creams",
+        "quantity": "250 g (241 ml)",
+        "packaging": null,
+        "labels": "Green Dot, metal recycles forever, Triman",
+        "manufacturing_places": null,
+        "origins": null,
+        "countries": "Brazil, France, Hong Kong, Switzerland, United Kingdom"
+      },
+      "identity_documented_fields": 7,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.7,
+      "missing_identity_fields": [
+        "Embalagem",
+        "Local de fabricação",
+        "Origem declarada"
+      ],
+      "open_food_facts_completeness": 0.7,
+      "last_modified": 1797670141,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": "https://world.openfoodfacts.org/api/v2/product/3155250349793.json",
+        "fetched_at": "2026-12-22T01:29:42Z",
+        "license": "Open Database License (ODbL) for the database, CC BY-SA for individual contents"
+      },
+      "notes": "Identidade vem do catálogo público. Os campos econômicos permanecem nulos porque nenhuma fonte os sustenta."
+    },
+    {
+      "barcode": "1234567890999",
+      "found_in_catalogue": false,
+      "identity": {
+        "barcode": null,
+        "name": null,
+        "brands": null,
+        "categories": null,
+        "quantity": null,
+        "packaging": null,
+        "labels": null,
+        "manufacturing_places": null,
+        "origins": null,
+        "countries": null
+      },
+      "identity_documented_fields": 0,
+      "identity_total_fields": 10,
+      "identity_completeness": 0.0,
+      "missing_identity_fields": [
+        "Código de barras",
+        "Nome do produto",
+        "Marca(s)",
+        "Categoria",
+        "Quantidade declarada",
+        "Embalagem",
+        "Selos e rótulos",
+        "Local de fabricação",
+        "Origem declarada",
+        "Países de venda"
+      ],
+      "open_food_facts_completeness": null,
+      "last_modified": null,
+      "economic": {
+        "price": {
+          "label": "Preço praticado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma fonte de preço consultada nesta demonstração."
+        },
+        "availability": {
+          "label": "Disponibilidade de oferta",
+          "value": null,
+          "status": "não verificado",
+          "reason": "O catálogo descreve o produto, não estoque nem oferta."
+        },
+        "producer_margin": {
+          "label": "Margem do produtor",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não existe no catálogo e não pode ser deduzida dele."
+        },
+        "buyer_need": {
+          "label": "Necessidade de comprador",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Nenhuma demanda real foi consultada."
+        },
+        "logistics_capacity": {
+          "label": "Capacidade logística",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        },
+        "volume_traded": {
+          "label": "Volume negociado",
+          "value": null,
+          "status": "não verificado",
+          "reason": "Não consta no catálogo."
+        }
+      },
+      "source": {
+        "catalogue": "Open Food Facts",
+        "url": null,
+        "fetched_at": null
+      },
+      "notes": "Consulta não concluída: could not fetch 1234567890999: HTTP Error 404: Not Found. Isso não diz nada sobre o produto."
+    }
+  ]
+}

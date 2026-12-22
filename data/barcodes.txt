@@ -1,0 +1,10 @@
+# Barcodes used by the demonstration. Public catalogue entries, no account needed.
+# The last line does not exist in the catalogue on purpose: the demo must show
+# what absence looks like instead of inventing a product.
+7891000100103
+7894900010015
+7891910000197
+7891000053508
+5601045300022
+3155250349793
+1234567890999
