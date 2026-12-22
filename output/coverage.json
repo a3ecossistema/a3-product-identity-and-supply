@@ -1,0 +1,244 @@
+{
+  "categories": [
+    {
+      "category_tag": "en:condensed-milks",
+      "products_sampled": 50,
+      "catalogue_total_reported": 364,
+      "fetched_at": "2026-12-22T13:37:59Z",
+      "source_url": "https://world.openfoodfacts.org/api/v2/search",
+      "query": "categories_tags=en%3Acondensed-milks&fields=code%2Cproduct_name%2Cproduct_name_pt%2Cgeneric_name_pt%2Cbrands%2Ccategories%2Cquantity%2Cpackaging%2Clabels%2Corigins%2Cmanufacturing_places%2Ccountries%2Ccompleteness%2Clast_modified_t&page_size=50",
+      "fields": {
+        "barcode": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "name": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "brands": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "categories": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "quantity": {
+          "present": 42,
+          "rate": 0.84
+        },
+        "packaging": {
+          "present": 27,
+          "rate": 0.54
+        },
+        "labels": {
+          "present": 28,
+          "rate": 0.56
+        },
+        "manufacturing_places": {
+          "present": 9,
+          "rate": 0.18
+        },
+        "origins": {
+          "present": 18,
+          "rate": 0.36
+        },
+        "countries": {
+          "present": 50,
+          "rate": 1.0
+        }
+      },
+      "weakest_fields": [
+        {
+          "field": "manufacturing_places",
+          "rate": 0.18
+        },
+        {
+          "field": "origins",
+          "rate": 0.36
+        },
+        {
+          "field": "packaging",
+          "rate": 0.54
+        }
+      ],
+      "strongest_fields": [
+        {
+          "field": "countries",
+          "rate": 1.0
+        },
+        {
+          "field": "categories",
+          "rate": 1.0
+        },
+        {
+          "field": "brands",
+          "rate": 1.0
+        }
+      ],
+      "open_food_facts_completeness_mean": 0.774,
+      "note": "Amostra dos primeiros produtos devolvidos pela busca, não uma amostra aleatória. Mede documentação do catálogo, não qualidade do produto."
+    },
+    {
+      "category_tag": "en:soy-milks",
+      "products_sampled": 50,
+      "catalogue_total_reported": 1878,
+      "fetched_at": "2026-12-22T13:38:07Z",
+      "source_url": "https://world.openfoodfacts.org/api/v2/search",
+      "query": "categories_tags=en%3Asoy-milks&fields=code%2Cproduct_name%2Cproduct_name_pt%2Cgeneric_name_pt%2Cbrands%2Ccategories%2Cquantity%2Cpackaging%2Clabels%2Corigins%2Cmanufacturing_places%2Ccountries%2Ccompleteness%2Clast_modified_t&page_size=50",
+      "fields": {
+        "barcode": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "name": {
+          "present": 48,
+          "rate": 0.96
+        },
+        "brands": {
+          "present": 49,
+          "rate": 0.98
+        },
+        "categories": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "quantity": {
+          "present": 49,
+          "rate": 0.98
+        },
+        "packaging": {
+          "present": 41,
+          "rate": 0.82
+        },
+        "labels": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "manufacturing_places": {
+          "present": 22,
+          "rate": 0.44
+        },
+        "origins": {
+          "present": 27,
+          "rate": 0.54
+        },
+        "countries": {
+          "present": 50,
+          "rate": 1.0
+        }
+      },
+      "weakest_fields": [
+        {
+          "field": "manufacturing_places",
+          "rate": 0.44
+        },
+        {
+          "field": "origins",
+          "rate": 0.54
+        },
+        {
+          "field": "packaging",
+          "rate": 0.82
+        }
+      ],
+      "strongest_fields": [
+        {
+          "field": "countries",
+          "rate": 1.0
+        },
+        {
+          "field": "labels",
+          "rate": 1.0
+        },
+        {
+          "field": "categories",
+          "rate": 1.0
+        }
+      ],
+      "open_food_facts_completeness_mean": 0.878,
+      "note": "Amostra dos primeiros produtos devolvidos pela busca, não uma amostra aleatória. Mede documentação do catálogo, não qualidade do produto."
+    },
+    {
+      "category_tag": "en:fruit-juices",
+      "products_sampled": 50,
+      "catalogue_total_reported": 22032,
+      "fetched_at": "2026-12-22T13:38:10Z",
+      "source_url": "https://world.openfoodfacts.org/api/v2/search",
+      "query": "categories_tags=en%3Afruit-juices&fields=code%2Cproduct_name%2Cproduct_name_pt%2Cgeneric_name_pt%2Cbrands%2Ccategories%2Cquantity%2Cpackaging%2Clabels%2Corigins%2Cmanufacturing_places%2Ccountries%2Ccompleteness%2Clast_modified_t&page_size=50",
+      "fields": {
+        "barcode": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "name": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "brands": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "categories": {
+          "present": 50,
+          "rate": 1.0
+        },
+        "quantity": {
+          "present": 46,
+          "rate": 0.92
+        },
+        "packaging": {
+          "present": 32,
+          "rate": 0.64
+        },
+        "labels": {
+          "present": 39,
+          "rate": 0.78
+        },
+        "manufacturing_places": {
+          "present": 9,
+          "rate": 0.18
+        },
+        "origins": {
+          "present": 12,
+          "rate": 0.24
+        },
+        "countries": {
+          "present": 50,
+          "rate": 1.0
+        }
+      },
+      "weakest_fields": [
+        {
+          "field": "manufacturing_places",
+          "rate": 0.18
+        },
+        {
+          "field": "origins",
+          "rate": 0.24
+        },
+        {
+          "field": "packaging",
+          "rate": 0.64
+        }
+      ],
+      "strongest_fields": [
+        {
+          "field": "countries",
+          "rate": 1.0
+        },
+        {
+          "field": "categories",
+          "rate": 1.0
+        },
+        {
+          "field": "brands",
+          "rate": 1.0
+        }
+      ],
+      "open_food_facts_completeness_mean": 0.801,
+      "note": "Amostra dos primeiros produtos devolvidos pela busca, não uma amostra aleatória. Mede documentação do catálogo, não qualidade do produto."
+    }
+  ]
+}

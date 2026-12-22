@@ -44,3 +44,11 @@ Three different outcomes, kept apart:
 ## Etiquette
 
 One request per barcode, 1.5 s apart, fixed `User-Agent` with contact, read-only. No bulk crawling, no writes, no scraping of images beyond the single field list.
+
+
+## Coverage measurement
+
+`a3_off/coverage.py` samples the first 50 products of a category (not a random sample; stated as a limitation) and counts presence per identity field. Two rules keep it honest:
+
+- Presence means a non-empty value in the catalogue, nothing more. It does not mean the value is correct.
+- A category with no products returns a rate of `None`, not `0.0`, so "nobody documented this" is never confused with "nobody filled this field".
